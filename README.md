@@ -56,3 +56,7 @@ claude-skills/
 ```
 
 To add a skill, create a folder named after it with a `SKILL.md` inside, then add a row to the table above.
+
+## License
+
+Released under the [MIT License](LICENSE).
